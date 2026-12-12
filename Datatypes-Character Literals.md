@@ -8,10 +8,10 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 2. Print the character `'a'`.
 
 ## 🧾 Program
-
+```python
 print('T')
 print('a')
-
+```
 ## Output
 ![alt text](<outputs/Screenshot 2026-12-12 085405.png>)
 
